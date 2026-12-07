@@ -1,5 +1,10 @@
 # Packet Replay IDS · 网络入侵检测与回放验证
 
+[![Offline tests](https://github.com/zouwuy/packet-replay-ids/actions/workflows/tests.yml/badge.svg)](https://github.com/zouwuy/packet-replay-ids/actions/workflows/tests.yml)
+![Python](https://img.shields.io/badge/Python-3.11%20%7C%203.12-3776AB?logo=python&logoColor=white)
+![Tests](https://img.shields.io/badge/Tests-106-success)
+![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux-blue)
+
 同一份流量，实时分析和事后回放能否得到相同的告警？这个 Python 项目让两种模式共用解析器和检测规则，并把每条告警关联到触发它的报文编号，方便逐条复核。
 
 **347 条合成报文 · 6 条告警 · 106 项测试通过**　｜　[查看告警明细](docs/example-alerts.csv) · [下载后打开交互报告](docs/example-report.html)
