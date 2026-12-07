@@ -1,0 +1,17 @@
+{
+  "window_seconds": 10.0,
+  "port_scan_ports": 10,
+  "rate_window_seconds": 1.0,
+  "syn_packets": 50,
+  "udp_packets": 100,
+  "icmp_packets": 30,
+  "cooldown_seconds": 10.0,
+  "allow_sources": [],
+  "max_packets": 200000,
+  "slow_window_seconds": 60.0,
+  "horizontal_hosts": 10,
+  "syn_dedup_seconds": 3.0,
+  "enable_slow_scan": true,
+  "enable_horizontal_scan": true,
+  "icmp_echo_only": true
+}

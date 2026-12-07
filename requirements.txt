@@ -1,0 +1,2 @@
+# Runtime and tests use the Python standard library only.
+# Python >= 3.10; recommended Windows Python 3.11.

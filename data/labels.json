@@ -1,0 +1,105 @@
+{
+  "origin": "locally generated synthetic packets; not real captured traffic",
+  "unit": "one scenario / one capture file",
+  "scenarios": [
+    {
+      "scenario": "port_scan",
+      "file": "port_scan.pcap",
+      "attack": true,
+      "target_rule": "PORT_SCAN",
+      "source": "192.0.2.10",
+      "packets": 12,
+      "description": "连续访问12个不同目的端口"
+    },
+    {
+      "scenario": "syn_burst",
+      "file": "syn_burst.pcap",
+      "attack": true,
+      "target_rule": "SYN_RATE",
+      "source": "192.0.2.11",
+      "packets": 60,
+      "description": "同一目标端口60个SYN请求"
+    },
+    {
+      "scenario": "udp_burst",
+      "file": "udp_burst.pcap",
+      "attack": true,
+      "target_rule": "UDP_RATE",
+      "source": "192.0.2.12",
+      "packets": 120,
+      "description": "短时密集UDP流量"
+    },
+    {
+      "scenario": "icmp_burst",
+      "file": "icmp_burst.pcap",
+      "attack": true,
+      "target_rule": "ICMP_RATE",
+      "source": "192.0.2.13",
+      "packets": 40,
+      "description": "短时密集ICMP流量"
+    },
+    {
+      "scenario": "normal_tcp",
+      "file": "normal_tcp.pcap",
+      "attack": false,
+      "target_rule": null,
+      "source": "192.0.2.14",
+      "packets": 3,
+      "description": "低频TCP标志组合样本，不模拟完整双向握手"
+    },
+    {
+      "scenario": "normal_udp",
+      "file": "normal_udp.pcap",
+      "attack": false,
+      "target_rule": null,
+      "source": "192.0.2.15",
+      "packets": 20,
+      "description": "低频UDP业务"
+    },
+    {
+      "scenario": "normal_icmp",
+      "file": "normal_icmp.pcap",
+      "attack": false,
+      "target_rule": null,
+      "source": "192.0.2.16",
+      "packets": 5,
+      "description": "低频连通性检查"
+    },
+    {
+      "scenario": "syn_retransmits",
+      "file": "syn_retransmits.pcap",
+      "attack": false,
+      "target_rule": null,
+      "source": "192.0.2.17",
+      "packets": 20,
+      "description": "同端口重复请求未达到频率阈值"
+    },
+    {
+      "scenario": "ack_many_ports",
+      "file": "ack_many_ports.pcap",
+      "attack": false,
+      "target_rule": null,
+      "source": "192.0.2.18",
+      "packets": 15,
+      "description": "多个端口ACK报文不计为SYN扫描"
+    },
+    {
+      "scenario": "benign_diagnostic_burst",
+      "file": "benign_diagnostic_burst.pcap",
+      "attack": false,
+      "target_rule": null,
+      "source": "192.0.2.19",
+      "packets": 40,
+      "description": "已知正常诊断工具的高频流量，展示误报"
+    },
+    {
+      "scenario": "slow_port_scan",
+      "file": "slow_port_scan.pcap",
+      "attack": true,
+      "target_rule": "SLOW_SCAN",
+      "source": "192.0.2.20",
+      "packets": 12,
+      "description": "低速扫描由60秒窗口检测"
+    }
+  ]
+}
