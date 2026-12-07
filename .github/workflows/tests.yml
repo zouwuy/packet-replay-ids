@@ -1,0 +1,31 @@
+name: Offline tests
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    strategy:
+      matrix:
+        python: ['3.11', '3.12']
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+
+      - run: python tools/verify.py
+
+      - run: python app.py analyze data/mixed.pcap -o output/demo
+
+      - run: python tools/validate_samples.py
+
+      - run: python tools/evaluate.py
+      
